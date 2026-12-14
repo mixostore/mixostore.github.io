@@ -147,11 +147,32 @@
   .order{background:var(--navy);color:#fff}
   .order h2{color:#fff}
   .order p.sub{color:#C9D3E2}
-  .form-shell{
-    background:#fff;border-radius:var(--radius);overflow:hidden;
+  .order-form{
+    background:#fff;border-radius:var(--radius);padding:22px;
     box-shadow:0 18px 40px rgba(0,0,0,.25);
+    display:grid;gap:16px;
   }
-  .form-shell iframe{display:block;width:100%;border:0;height:1180px;background:#fff}
+  .field{display:grid;gap:6px}
+  .field label,.field legend{font-size:14px;font-weight:700;color:var(--ink);padding:0}
+  .field input[type=text],.field input[type=tel],.field textarea{
+    width:100%;font:inherit;font-size:15px;color:var(--ink);
+    background:#F7F8F4;border:1.5px solid var(--line);border-radius:12px;
+    padding:12px 14px;outline:none;
+  }
+  .field textarea{resize:vertical;min-height:78px}
+  .field input:focus,.field textarea:focus{border-color:var(--navy);background:#fff}
+  fieldset.field{border:0;margin:0;padding:0;display:grid;gap:8px}
+  .opt{
+    display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:#33415C;
+    background:#F7F8F4;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;cursor:pointer;
+  }
+  .opt:has(input:checked){border-color:var(--navy);background:#EFF3E9}
+  .opt input{accent-color:var(--navy);width:18px;height:18px}
+  .order-form .btn{width:100%;padding:14px 20px;font-size:16px}
+  .form-hint{margin:0;font-size:12.5px;color:var(--muted);text-align:center}
+  .thanks{background:#fff;border-radius:var(--radius);padding:26px;text-align:center}
+  .thanks h3{margin:0 0 8px;font-size:20px;font-weight:800;color:var(--navy)}
+  .thanks p{margin:0;color:#33415C;font-size:15px}
   .form-fallback{margin-top:14px;font-size:13.5px;color:#C9D3E2;text-align:center}
   .form-fallback a{color:var(--lime)}
 
@@ -255,7 +276,7 @@
           <h3>كرسي الصلاة</h3>
           <p>كرسي بيتثبت على الأرض وبيسهّل السجود لمن عنده مشكلة في الركبة أو الظهر. خفيف، وبيتشال بسهولة بين البيت والمسجد.</p>
           <div class="price"><b>450</b><span>جنيه</span></div>
-          <a class="btn btn-navy" href="#order">اطلب كرسي الصلاة</a>
+          <a class="btn btn-navy" href="#order" data-product="كرسي الصلاة">اطلب كرسي الصلاة</a>
         </article>
 
         <article class="card">
@@ -270,7 +291,7 @@
           <h3>جهاز قياس الأكسجين والنبض</h3>
           <p>جهاز صغير بيتحط على الصباع وبيقيس نسبة الأكسجين في الدم ومعدل النبض. حجمه صغير وبيتشال في الجيب.</p>
           <div class="price"><b>450</b><span>جنيه</span></div>
-          <a class="btn btn-navy" href="#order">اطلب جهاز الأكسجين</a>
+          <a class="btn btn-navy" href="#order" data-product="جهاز قياس الأكسجين والنبض">اطلب جهاز الأكسجين</a>
         </article>
 
         <article class="card">
@@ -298,13 +319,41 @@
     <div class="wrap">
       <h2>اطلب دلوقتي</h2>
       <p class="sub">املا البيانات تحت وهنتواصل معاك على الموبايل نأكد الطلب. مش بتدفع أي حاجة على الموقع.</p>
-      <div class="form-shell">
-        <iframe
-          src="https://docs.google.com/forms/d/e/1FAIpQLSdR4bzE4csBbhZJOPD9D5FYlgw9cdCMTHuwmIhRG8_3lflp2w/viewform?embedded=true"
-          title="نموذج طلب ميكزو ستور"
-          loading="lazy">جارٍ تحميل الفورم…</iframe>
+      <form class="order-form" id="orderForm" action="https://docs.google.com/forms/d/e/1FAIpQLSdR4bzE4csBbhZJOPD9D5FYlgw9cdCMTHuwmIhRG8_3lflp2w/formResponse" method="POST" target="orderSink">
+        <div class="field">
+          <label for="f-name">الاسم بالكامل</label>
+          <input id="f-name" name="entry.1037238955" type="text" required autocomplete="name" placeholder="الاسم اللي تحب نناديك بيه">
+        </div>
+        <div class="field">
+          <label for="f-phone">رقم الموبايل</label>
+          <input id="f-phone" name="entry.21191049" type="tel" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+        </div>
+        <div class="field">
+          <label for="f-addr">العنوان بالتفصيل</label>
+          <textarea id="f-addr" name="entry.60102207" required rows="3" placeholder="المحافظة، المدينة، الشارع، رقم العمارة، وعلامة مميزة"></textarea>
+        </div>
+        <fieldset class="field">
+          <legend>المنتج</legend>
+          <label class="opt"><input type="radio" name="entry.646203831" value="كرسي الصلاة" required> كرسي الصلاة — 450 جنيه</label>
+          <label class="opt"><input type="radio" name="entry.646203831" value="جهاز قياس الأكسجين والنبض"> جهاز قياس الأكسجين والنبض — 450 جنيه</label>
+          <label class="opt"><input type="radio" name="entry.646203831" value="جلسة مساج منزلي"> جلسة مساج منزلي</label>
+          <label class="opt"><input type="radio" name="entry.646203831" value="منتج تاني / مش متأكد"> منتج تاني / مش متأكد</label>
+        </fieldset>
+        <div class="field">
+          <label for="f-notes">ملاحظات (اختياري)</label>
+          <textarea id="f-notes" name="entry.489166538" rows="2" placeholder="أي تفاصيل تحب تضيفها"></textarea>
+        </div>
+        <input type="hidden" name="fvv" value="1">
+        <input type="hidden" name="pageHistory" value="0">
+        <button class="btn btn-navy" type="submit">ابعت الطلب</button>
+        <p class="form-hint">التوصيل 50 جنيه. هنكلمك نأكد الطلب قبل ما نرسله.</p>
+      </form>
+      <div class="thanks" id="thanks" hidden>
+        <h3>وصلنا طلبك</h3>
+        <p>هنكلمك على الموبايل نأكد الطلب والسعر النهائي مع التوصيل. لو محتاج حاجة، كلمنا على ماسنجر.</p>
       </div>
-      <p class="form-fallback">لو الفورم مش ظاهر عندك، <a href="https://docs.google.com/forms/d/e/1FAIpQLSdR4bzE4csBbhZJOPD9D5FYlgw9cdCMTHuwmIhRG8_3lflp2w/viewform" target="_blank" rel="noopener">افتحه من هنا</a>.</p>
+      <iframe name="orderSink" id="orderSink" title="order" style="display:none" aria-hidden="true"></iframe>
+      <p class="form-fallback">مش عارف تكمل الفورم؟ <a href="https://m.me/mixostore.eg" target="_blank" rel="noopener">كلمنا على ماسنجر</a>.</p>
     </div>
   </section>
 
@@ -390,6 +439,24 @@
 <div class="mobile-cta">
   <a class="btn btn-lime" href="#order">اطلب دلوقتي</a>
 </div>
+
+<script>
+  document.querySelectorAll('[data-product]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var v = a.getAttribute('data-product');
+      var r = document.querySelector('input[name="entry.646203831"][value="' + v + '"]');
+      if (r) { r.checked = true; }
+    });
+  });
+  document.getElementById('orderForm').addEventListener('submit', function(){
+    setTimeout(function(){
+      document.getElementById('orderForm').style.display = 'none';
+      var t = document.getElementById('thanks');
+      t.hidden = false;
+      t.scrollIntoView({behavior:'smooth', block:'center'});
+    }, 1400);
+  });
+</script>
 
 </body>
 </html>
