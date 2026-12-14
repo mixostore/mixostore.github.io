@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ميكزو ستور | Mixo Store — منتجات مختارة للبيت والراحة</title>
-<meta name="description" content="ميكزو ستور: منتجات مختارة للبيت والصحة والراحة، توصيل لباب البيت، وتفتح المنتج وتتأكد منه قبل ما تدفع. الطلب على ماسنجر.">
+<meta name="description" content="ميكزو ستور: منتجات مختارة للبيت والصحة والراحة، أسعار واضحة، توصيل 50 جنيه، وتفتح المنتج وتتأكد منه قبل ما تدفع. اطلب من الموقع في دقيقة.">
 <meta name="theme-color" content="#0B1B33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ميكزو ستور | Mixo Store">
-<meta property="og:description" content="منتجات مختارة للبيت والصحة والراحة. الطلب على ماسنجر، وتفتح المنتج وتتأكد منه قبل ما تدفع.">
+<meta property="og:description" content="منتجات مختارة للبيت والصحة والراحة. أسعار واضحة، توصيل 50 جنيه، وتفتح المنتج وتتأكد منه قبل ما تدفع.">
 <meta property="og:locale" content="ar_EG">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B33'/%3E%3Cpath d='M14 46V18h7l11 16 11-16h7v28h-7V30l-8 11h-6l-8-11v16z' fill='%23C6F135'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,9 +38,7 @@
   a{color:inherit}
   img{max-width:100%}
   .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-  /* header */
   header.site{
     position:sticky;top:0;z-index:20;
     background:rgba(11,27,51,.96);
@@ -74,11 +72,10 @@
   .btn-navy:hover{background:var(--navy-2)}
   .head-cta{display:none}
 
-  /* hero */
   .hero{background:var(--navy);color:#fff;padding:44px 0 52px;position:relative;overflow:hidden}
   .hero:after{
     content:"";position:absolute;inset-inline-end:-120px;top:-120px;width:340px;height:340px;
-    background:radial-gradient(circle,rgba(198,241,53,.22),transparent 62%);
+    background:radial-gradient(circle, rgba(198,241,53,.22), transparent 62%);
   }
   .hero .wrap{position:relative;z-index:1}
   .eyebrow{
@@ -91,7 +88,6 @@
   .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
   .hero .actions .btn{flex:1 1 auto;min-width:180px}
 
-  /* trust strip */
   .trust{background:var(--lime);color:var(--navy)}
   .trust ul{list-style:none;margin:0;padding:14px 0;display:grid;gap:10px;font-weight:700;font-size:14px}
   .trust li{display:flex;align-items:center;gap:8px}
@@ -101,7 +97,6 @@
   h2{font-size:23px;margin:0 0 6px;font-weight:800;letter-spacing:-.2px}
   .sub{margin:0 0 26px;color:var(--muted);font-size:15px}
 
-  /* products */
   .grid{display:grid;gap:16px;grid-template-columns:1fr}
   .card{
     background:#fff;border:1px solid var(--line);border-radius:var(--radius);
@@ -118,6 +113,9 @@
     align-self:flex-start;font-size:11.5px;font-weight:700;color:var(--navy);
     background:#EFF3E9;border:1px solid var(--line);border-radius:999px;padding:3px 10px;
   }
+  .price{display:flex;align-items:baseline;gap:6px;margin-top:2px}
+  .price b{font-size:22px;font-weight:800;color:var(--navy)}
+  .price span{font-size:13px;color:var(--muted)}
   .card .btn{width:100%;font-size:14.5px;padding:11px 16px}
   .price-note{
     margin-top:18px;background:#fff;border:1px dashed #C9D2C0;border-radius:14px;
@@ -125,13 +123,9 @@
   }
   .price-note b{color:var(--ink)}
 
-  /* steps */
   .steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .steps ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
-  .steps li{
-    display:flex;gap:14px;align-items:flex-start;
-    counter-increment:s;
-  }
+  .steps li{display:flex;gap:14px;align-items:flex-start;counter-increment:s}
   .steps li:before{
     content:counter(s);
     flex:0 0 auto;width:32px;height:32px;border-radius:50%;
@@ -141,19 +135,27 @@
   .steps li b{display:block;font-size:15.5px}
   .steps li span{color:var(--muted);font-size:14.5px}
 
-  /* info blocks */
   .cols{display:grid;gap:16px}
   .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .panel h3{margin:0 0 10px;font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
   .panel p{margin:0 0 10px;font-size:14.8px;color:#33415C}
   .panel p:last-child{margin-bottom:0}
-  .panel ul{margin:0;padding-inline-start:18px;font-size:14.8px;color:#33415C}
-  .panel li{margin-bottom:6px}
   .src{font-size:12.5px;color:var(--muted)}
   .src a{color:var(--navy);text-decoration:underline}
 
-  /* contact */
-  .contact{background:var(--navy);color:#fff;border-radius:22px;padding:28px 22px;margin:0 0 8px}
+  /* order form */
+  .order{background:var(--navy);color:#fff}
+  .order h2{color:#fff}
+  .order p.sub{color:#C9D3E2}
+  .form-shell{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 18px 40px rgba(0,0,0,.25);
+  }
+  .form-shell iframe{display:block;width:100%;border:0;height:1180px;background:#fff}
+  .form-fallback{margin-top:14px;font-size:13.5px;color:#C9D3E2;text-align:center}
+  .form-fallback a{color:var(--lime)}
+
+  .contact{background:var(--navy-2);color:#fff;border-radius:22px;padding:28px 22px;margin:0 0 8px}
   .contact h2{color:#fff}
   .contact p{color:#C9D3E2;margin:0 0 18px;font-size:15px}
   .contact .actions{display:flex;flex-wrap:wrap;gap:12px}
@@ -164,7 +166,6 @@
   footer.site b{color:var(--ink)}
   footer.site a{color:var(--ink);text-decoration:none;border-bottom:1px solid #C9D2C0}
 
-  /* sticky mobile cta */
   .mobile-cta{
     position:fixed;inset-inline:0;bottom:0;z-index:30;
     background:rgba(11,27,51,.97);border-top:1px solid rgba(198,241,53,.25);
@@ -190,6 +191,7 @@
     .mobile-cta{display:none}
     body{padding-bottom:0}
     section{padding:60px 0}
+    .form-shell iframe{height:1060px}
   }
 </style>
 </head>
@@ -203,12 +205,12 @@
     </a>
     <nav class="top" aria-label="أقسام الموقع">
       <a href="#products">المنتجات</a>
+      <a href="#order">اطلب</a>
       <a href="#how">إزاي تطلب</a>
       <a href="#delivery">التوصيل</a>
       <a href="#returns">الاسترجاع</a>
-      <a href="#contact">كلمنا</a>
     </nav>
-    <a class="btn btn-lime head-cta" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
+    <a class="btn btn-lime head-cta" href="#order">اطلب دلوقتي</a>
   </div>
 </header>
 
@@ -216,12 +218,12 @@
 
   <section class="hero">
     <div class="wrap">
-      <span class="eyebrow">توصيل لباب البيت · تفتح وتتأكد قبل ما تدفع</span>
+      <span class="eyebrow">توصيل 50 جنيه · تفتح وتتأكد قبل ما تدفع</span>
       <h1>منتجات مختارة للبيت<br>والراحة والصحة</h1>
-      <p class="lead">ميكزو ستور بيختار منتجات بسيطة بتفرق في يومك: حاجات للراحة، وأجهزة صغيرة للبيت. بتوصل لباب البيت، وتقدر تفتحها وتتأكد منها قبل ما تدفع.</p>
+      <p class="lead">ميكزو ستور بيختار منتجات بسيطة بتفرق في يومك: حاجات للراحة، وأجهزة صغيرة للبيت. السعر واضح، والتوصيل 50 جنيه، وتقدر تفتح المنتج وتتأكد منه قبل ما تدفع.</p>
       <div class="actions">
-        <a class="btn btn-lime" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
-        <a class="btn btn-ghost" href="#products">شوف المنتجات</a>
+        <a class="btn btn-lime" href="#order">اطلب دلوقتي</a>
+        <a class="btn btn-ghost" href="#products">شوف المنتجات والأسعار</a>
       </div>
     </div>
   </section>
@@ -231,15 +233,15 @@
       <ul>
         <li><span class="dot"></span> تفتح المنتج وتتأكد منه قبل الدفع</li>
         <li><span class="dot"></span> استرجاع 14 يوم من الاستلام</li>
-        <li><span class="dot"></span> التوصيل بيتم التأكيد عليه قبل الطلب</li>
+        <li><span class="dot"></span> التوصيل 50 جنيه على الطلب</li>
       </ul>
     </div>
   </div>
 
   <section id="products">
     <div class="wrap">
-      <h2>المنتجات</h2>
-      <p class="sub">دي المنتجات المتاحة دلوقتي على ميكزو ستور. الأسعار بتتأكد على ماسنجر.</p>
+      <h2>المنتجات والأسعار</h2>
+      <p class="sub">دي المنتجات المتاحة دلوقتي، والسعر شامل المنتج بس. التوصيل 50 جنيه على الطلب.</p>
       <div class="grid">
 
         <article class="card">
@@ -252,7 +254,8 @@
           <span class="tag">راحة في الصلاة</span>
           <h3>كرسي الصلاة</h3>
           <p>كرسي بيتثبت على الأرض وبيسهّل السجود لمن عنده مشكلة في الركبة أو الظهر. خفيف، وبيتشال بسهولة بين البيت والمسجد.</p>
-          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن السعر</a>
+          <div class="price"><b>450</b><span>جنيه</span></div>
+          <a class="btn btn-navy" href="#order">اطلب كرسي الصلاة</a>
         </article>
 
         <article class="card">
@@ -266,7 +269,8 @@
           <span class="tag">جهاز منزلي</span>
           <h3>جهاز قياس الأكسجين والنبض</h3>
           <p>جهاز صغير بيتحط على الصباع وبيقيس نسبة الأكسجين في الدم ومعدل النبض. حجمه صغير وبيتشال في الجيب.</p>
-          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن السعر</a>
+          <div class="price"><b>450</b><span>جنيه</span></div>
+          <a class="btn btn-navy" href="#order">اطلب جهاز الأكسجين</a>
         </article>
 
         <article class="card">
@@ -279,26 +283,41 @@
           <span class="tag">في البيت</span>
           <h3>جلسة مساج منزلي</h3>
           <p>جلسة مساج بتتم في البيت. بنتفق على الميعاد والتفاصيل على ماسنجر قبل الحجز.</p>
-          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن التفاصيل</a>
+          <div class="price"><b>اسأل</b><span>عن سعر الجلسة</span></div>
+          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن الجلسة</a>
         </article>
 
       </div>
       <div class="price-note">
-        <b>ليه مفيش أسعار على الموقع؟</b> الأسعار والعروض بتتغير، وبنأكدلك السعر النهائي ومصاريف التوصيل قبل ما تأكد الطلب. ابعتلنا اسم المنتج ومحافظتك على ماسنجر.
+        <b>السعر النهائي:</b> سعر المنتج + <b>50 جنيه</b> توصيل. يعني كرسي الصلاة أو جهاز الأكسجين = 500 جنيه بالتوصيل.
       </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <h2>اطلب دلوقتي</h2>
+      <p class="sub">املا البيانات تحت وهنتواصل معاك على الموبايل نأكد الطلب. مش بتدفع أي حاجة على الموقع.</p>
+      <div class="form-shell">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSdR4bzE4csBbhZJOPD9D5FYlgw9cdCMTHuwmIhRG8_3lflp2w/viewform?embedded=true"
+          title="نموذج طلب ميكزو ستور"
+          loading="lazy">جارٍ تحميل الفورم…</iframe>
+      </div>
+      <p class="form-fallback">لو الفورم مش ظاهر عندك، <a href="https://docs.google.com/forms/d/e/1FAIpQLSdR4bzE4csBbhZJOPD9D5FYlgw9cdCMTHuwmIhRG8_3lflp2w/viewform" target="_blank" rel="noopener">افتحه من هنا</a>.</p>
     </div>
   </section>
 
   <section class="steps" id="how">
     <div class="wrap">
       <h2>إزاي تطلب</h2>
-      <p class="sub">الطلب كله بيتم على ماسنجر، في 3 خطوات.</p>
+      <p class="sub">3 خطوات بس.</p>
       <ol>
         <li>
-          <div><b>ابعتلنا رسالة</b><span>اكتب اسم المنتج اللي عاجبك، ومحافظتك، ورقم تليفونك.</span></div>
+          <div><b>ابعت الطلب</b><span>املا الفورم فوق: الاسم، رقم الموبايل، والعنوان بالتفصيل، والمنتج اللي عايزه.</span></div>
         </li>
         <li>
-          <div><b>نأكدلك الطلب</b><span>بنبعتلك السعر النهائي، ومدة التوصيل، وطريقة الدفع. مش بنأكد الطلب غير لما توافق.</span></div>
+          <div><b>نكلمك نأكد</b><span>بنتصل أو نبعتلك على الموبايل نأكد الطلب والسعر النهائي مع التوصيل. مش بنأكد الطلب غير لما توافق.</span></div>
         </li>
         <li>
           <div><b>استلم واتأكد</b><span>الطلب بيوصلك، بتفتحه وتتأكد منه، وبعدها بتدفع.</span></div>
@@ -310,12 +329,12 @@
   <section id="delivery">
     <div class="wrap">
       <h2>التوصيل</h2>
-      <p class="sub">التوصيل بيتم عن طريق شركة شحن، والتفاصيل بتتأكد قبل الطلب.</p>
+      <p class="sub">التوصيل 50 جنيه على الطلب.</p>
       <div class="cols">
         <div class="panel">
           <h3>التغطية والمواعيد</h3>
-          <p>التوصيل متاح حسب المحافظة. ابعتلنا محافظتك على ماسنجر، ونقولك لو التوصيل متاح ومدة الوصول المتوقعة قبل ما تأكد الطلب.</p>
-          <p>لو محافظتك مش مغطاة، بنقولك على طول ومش بناخد منك أي حاجة.</p>
+          <p>التوصيل بيتم عن طريق شركة شحن. بنأكدلك مدة الوصول على الموبايل قبل ما نرسل الطلب.</p>
+          <p>لو التوصيل مش متاح لمحافظتك، بنقولك قبل ما نأكد الطلب ومش بتدفع أي حاجة.</p>
         </div>
         <div class="panel">
           <h3>الدفع والاستلام</h3>
@@ -362,14 +381,14 @@
 <footer class="site">
   <div class="wrap">
     <div><b>ميكزو ستور</b> — The Mix You Need</div>
-    <div>منتجات مختارة للبيت والراحة والصحة · الطلب على ماسنجر</div>
+    <div>منتجات مختارة للبيت والراحة والصحة · التوصيل 50 جنيه</div>
     <div>الموقع مش بيقدم نصايح طبية. لو عندك سؤال عن حالتك الصحية، اسأل دكتورك.</div>
     <div>© 2026 ميكزو ستور</div>
   </div>
 </footer>
 
 <div class="mobile-cta">
-  <a class="btn btn-lime" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
+  <a class="btn btn-lime" href="#order">اطلب دلوقتي</a>
 </div>
 
 </body>
