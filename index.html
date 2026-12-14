@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميكزو ستور | Mixo Store — منتجات مختارة للبيت والراحة</title>
+<meta name="description" content="ميكزو ستور: منتجات مختارة للبيت والصحة والراحة، توصيل لباب البيت، وتفتح المنتج وتتأكد منه قبل ما تدفع. الطلب على ماسنجر.">
+<meta name="theme-color" content="#0B1B33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ميكزو ستور | Mixo Store">
+<meta property="og:description" content="منتجات مختارة للبيت والصحة والراحة. الطلب على ماسنجر، وتفتح المنتج وتتأكد منه قبل ما تدفع.">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B33'/%3E%3Cpath d='M14 46V18h7l11 16 11-16h7v28h-7V30l-8 11h-6l-8-11v16z' fill='%23C6F135'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1B33;
+    --navy-2:#132A4A;
+    --lime:#C6F135;
+    --paper:#F7F8F4;
+    --ink:#101828;
+    --muted:#5B6579;
+    --line:#E3E7DE;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Cairo","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+    line-height:1.75;
+    font-size:16px;
+  }
+  a{color:inherit}
+  img{max-width:100%}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:20;
+    background:rgba(11,27,51,.96);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(198,241,53,.18);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+  .brand .mark{
+    width:38px;height:38px;border-radius:11px;background:var(--lime);
+    display:grid;place-items:center;color:var(--navy);font-weight:800;font-size:20px;
+    flex:0 0 auto;
+  }
+  .brand .name{display:flex;flex-direction:column;line-height:1.15}
+  .brand .name b{font-size:17px;font-weight:800;letter-spacing:.3px}
+  .brand .name span{font-size:11px;color:#A9B7CC;letter-spacing:.6px;text-transform:uppercase}
+  nav.top{display:none;gap:22px;font-size:14.5px;color:#D7DEEA}
+  nav.top a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+  nav.top a:hover{border-color:var(--lime);color:#fff}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;
+    border:2px solid transparent;cursor:pointer;transition:transform .12s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-lime{background:var(--lime);color:var(--navy)}
+  .btn-lime:hover{background:#D4F86A}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-2)}
+  .head-cta{display:none}
+
+  /* hero */
+  .hero{background:var(--navy);color:#fff;padding:44px 0 52px;position:relative;overflow:hidden}
+  .hero:after{
+    content:"";position:absolute;inset-inline-end:-120px;top:-120px;width:340px;height:340px;
+    background:radial-gradient(circle,rgba(198,241,53,.22),transparent 62%);
+  }
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+    color:var(--lime);background:rgba(198,241,53,.1);border:1px solid rgba(198,241,53,.3);
+    padding:6px 12px;border-radius:999px;margin-bottom:16px;
+  }
+  .hero h1{font-size:30px;line-height:1.35;margin:0 0 14px;font-weight:800;letter-spacing:-.2px}
+  .hero p.lead{margin:0 0 24px;color:#C9D3E2;font-size:16px;max-width:46ch}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .hero .actions .btn{flex:1 1 auto;min-width:180px}
+
+  /* trust strip */
+  .trust{background:var(--lime);color:var(--navy)}
+  .trust ul{list-style:none;margin:0;padding:14px 0;display:grid;gap:10px;font-weight:700;font-size:14px}
+  .trust li{display:flex;align-items:center;gap:8px}
+  .trust .dot{width:7px;height:7px;border-radius:50%;background:var(--navy);flex:0 0 auto}
+
+  section{padding:46px 0}
+  h2{font-size:23px;margin:0 0 6px;font-weight:800;letter-spacing:-.2px}
+  .sub{margin:0 0 26px;color:var(--muted);font-size:15px}
+
+  /* products */
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;display:flex;flex-direction:column;gap:12px;
+  }
+  .card .thumb{
+    border-radius:14px;background:linear-gradient(160deg,#EFF3E9,#E4EBD6);
+    height:132px;display:grid;place-items:center;color:var(--navy);
+  }
+  .card .thumb svg{width:76px;height:76px}
+  .card h3{margin:0;font-size:18px;font-weight:800}
+  .card p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+  .tag{
+    align-self:flex-start;font-size:11.5px;font-weight:700;color:var(--navy);
+    background:#EFF3E9;border:1px solid var(--line);border-radius:999px;padding:3px 10px;
+  }
+  .card .btn{width:100%;font-size:14.5px;padding:11px 16px}
+  .price-note{
+    margin-top:18px;background:#fff;border:1px dashed #C9D2C0;border-radius:14px;
+    padding:14px 16px;font-size:14px;color:var(--muted);
+  }
+  .price-note b{color:var(--ink)}
+
+  /* steps */
+  .steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+  .steps li{
+    display:flex;gap:14px;align-items:flex-start;
+    counter-increment:s;
+  }
+  .steps li:before{
+    content:counter(s);
+    flex:0 0 auto;width:32px;height:32px;border-radius:50%;
+    background:var(--navy);color:var(--lime);font-weight:800;
+    display:grid;place-items:center;font-size:15px;margin-top:2px;
+  }
+  .steps li b{display:block;font-size:15.5px}
+  .steps li span{color:var(--muted);font-size:14.5px}
+
+  /* info blocks */
+  .cols{display:grid;gap:16px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .panel h3{margin:0 0 10px;font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+  .panel p{margin:0 0 10px;font-size:14.8px;color:#33415C}
+  .panel p:last-child{margin-bottom:0}
+  .panel ul{margin:0;padding-inline-start:18px;font-size:14.8px;color:#33415C}
+  .panel li{margin-bottom:6px}
+  .src{font-size:12.5px;color:var(--muted)}
+  .src a{color:var(--navy);text-decoration:underline}
+
+  /* contact */
+  .contact{background:var(--navy);color:#fff;border-radius:22px;padding:28px 22px;margin:0 0 8px}
+  .contact h2{color:#fff}
+  .contact p{color:#C9D3E2;margin:0 0 18px;font-size:15px}
+  .contact .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .contact .actions .btn{flex:1 1 auto;min-width:170px}
+
+  footer.site{padding:30px 0 40px;color:var(--muted);font-size:13.5px}
+  footer.site .wrap{display:flex;flex-direction:column;gap:8px}
+  footer.site b{color:var(--ink)}
+  footer.site a{color:var(--ink);text-decoration:none;border-bottom:1px solid #C9D2C0}
+
+  /* sticky mobile cta */
+  .mobile-cta{
+    position:fixed;inset-inline:0;bottom:0;z-index:30;
+    background:rgba(11,27,51,.97);border-top:1px solid rgba(198,241,53,.25);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    display:flex;gap:10px;align-items:center;
+  }
+  .mobile-cta .btn{flex:1}
+  body{padding-bottom:76px}
+
+  @media (min-width:640px){
+    .hero h1{font-size:38px}
+    .trust ul{grid-template-columns:repeat(3,1fr)}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .cols{grid-template-columns:1fr 1fr}
+    .contact{padding:38px 34px}
+  }
+  @media (min-width:900px){
+    nav.top{display:flex}
+    .head-cta{display:inline-flex}
+    .hero{padding:64px 0 72px}
+    .hero h1{font-size:44px}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .mobile-cta{display:none}
+    body{padding-bottom:0}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="ميكزو ستور">
+      <span class="mark" aria-hidden="true">M</span>
+      <span class="name"><b>ميكزو ستور</b><span>The Mix You Need</span></span>
+    </a>
+    <nav class="top" aria-label="أقسام الموقع">
+      <a href="#products">المنتجات</a>
+      <a href="#how">إزاي تطلب</a>
+      <a href="#delivery">التوصيل</a>
+      <a href="#returns">الاسترجاع</a>
+      <a href="#contact">كلمنا</a>
+    </nav>
+    <a class="btn btn-lime head-cta" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">توصيل لباب البيت · تفتح وتتأكد قبل ما تدفع</span>
+      <h1>منتجات مختارة للبيت<br>والراحة والصحة</h1>
+      <p class="lead">ميكزو ستور بيختار منتجات بسيطة بتفرق في يومك: حاجات للراحة، وأجهزة صغيرة للبيت. بتوصل لباب البيت، وتقدر تفتحها وتتأكد منها قبل ما تدفع.</p>
+      <div class="actions">
+        <a class="btn btn-lime" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
+        <a class="btn btn-ghost" href="#products">شوف المنتجات</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li><span class="dot"></span> تفتح المنتج وتتأكد منه قبل الدفع</li>
+        <li><span class="dot"></span> استرجاع 14 يوم من الاستلام</li>
+        <li><span class="dot"></span> التوصيل بيتم التأكيد عليه قبل الطلب</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <h2>المنتجات</h2>
+      <p class="sub">دي المنتجات المتاحة دلوقتي على ميكزو ستور. الأسعار بتتأكد على ماسنجر.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 12v26h30"/><path d="M14 38v14"/><path d="M44 20v18"/><path d="M44 38h6"/>
+              <path d="M20 12h8"/>
+            </svg>
+          </div>
+          <span class="tag">راحة في الصلاة</span>
+          <h3>كرسي الصلاة</h3>
+          <p>كرسي بيتثبت على الأرض وبيسهّل السجود لمن عنده مشكلة في الركبة أو الظهر. خفيف، وبيتشال بسهولة بين البيت والمسجد.</p>
+          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="16" y="14" width="32" height="36" rx="7"/>
+              <path d="M24 24h16"/><path d="M24 32h8"/><path d="M24 40h8"/>
+              <circle cx="40" cy="38" r="4"/>
+            </svg>
+          </div>
+          <span class="tag">جهاز منزلي</span>
+          <h3>جهاز قياس الأكسجين والنبض</h3>
+          <p>جهاز صغير بيتحط على الصباع وبيقيس نسبة الأكسجين في الدم ومعدل النبض. حجمه صغير وبيتشال في الجيب.</p>
+          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 42c0-9 6-14 14-14s14 5 14 14"/><path d="M18 42h28"/><path d="M12 48h40"/>
+              <circle cx="32" cy="18" r="5"/>
+            </svg>
+          </div>
+          <span class="tag">في البيت</span>
+          <h3>جلسة مساج منزلي</h3>
+          <p>جلسة مساج بتتم في البيت. بنتفق على الميعاد والتفاصيل على ماسنجر قبل الحجز.</p>
+          <a class="btn btn-navy" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اسأل عن التفاصيل</a>
+        </article>
+
+      </div>
+      <div class="price-note">
+        <b>ليه مفيش أسعار على الموقع؟</b> الأسعار والعروض بتتغير، وبنأكدلك السعر النهائي ومصاريف التوصيل قبل ما تأكد الطلب. ابعتلنا اسم المنتج ومحافظتك على ماسنجر.
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <h2>إزاي تطلب</h2>
+      <p class="sub">الطلب كله بيتم على ماسنجر، في 3 خطوات.</p>
+      <ol>
+        <li>
+          <div><b>ابعتلنا رسالة</b><span>اكتب اسم المنتج اللي عاجبك، ومحافظتك، ورقم تليفونك.</span></div>
+        </li>
+        <li>
+          <div><b>نأكدلك الطلب</b><span>بنبعتلك السعر النهائي، ومدة التوصيل، وطريقة الدفع. مش بنأكد الطلب غير لما توافق.</span></div>
+        </li>
+        <li>
+          <div><b>استلم واتأكد</b><span>الطلب بيوصلك، بتفتحه وتتأكد منه، وبعدها بتدفع.</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap">
+      <h2>التوصيل</h2>
+      <p class="sub">التوصيل بيتم عن طريق شركة شحن، والتفاصيل بتتأكد قبل الطلب.</p>
+      <div class="cols">
+        <div class="panel">
+          <h3>التغطية والمواعيد</h3>
+          <p>التوصيل متاح حسب المحافظة. ابعتلنا محافظتك على ماسنجر، ونقولك لو التوصيل متاح ومدة الوصول المتوقعة قبل ما تأكد الطلب.</p>
+          <p>لو محافظتك مش مغطاة، بنقولك على طول ومش بناخد منك أي حاجة.</p>
+        </div>
+        <div class="panel">
+          <h3>الدفع والاستلام</h3>
+          <p>بتفتح المنتج وتتأكد منه قبل ما تدفع.</p>
+          <p>لو فيه أي مشكلة في المنتج وقت الاستلام، بلغنا على طول ومش محتاج تدفع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="returns" style="padding-top:0">
+    <div class="wrap">
+      <h2>الاسترجاع والاستبدال</h2>
+      <p class="sub">حقوقك القانونية كمستهلك في مصر.</p>
+      <div class="cols">
+        <div class="panel">
+          <h3>14 يوم من غير سبب</h3>
+          <p>من حقك ترجع أو تستبدل المنتج خلال 14 يوم من استلامه، من غير ما تذكر سبب، وتسترد قيمته من غير ما تتحمل نفقات.</p>
+        </div>
+        <div class="panel">
+          <h3>30 يوم لو فيه عيب</h3>
+          <p>لو المنتج فيه عيب، من حقك خلال 30 يوم من الاستلام تستبدله أو ترجعه وتسترد قيمته.</p>
+          <p class="src">المصدر: جهاز حماية المستهلك المصري — <a href="https://www.cpa.gov.eg" target="_blank" rel="noopener">cpa.gov.eg</a>. في استثناءات للسلع اللي طبيعتها متسمحش بالاسترجاع، زي السلع القابلة للتلف السريع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact">
+        <h2>كلمنا</h2>
+        <p>أي سؤال عن منتج أو طلب أو استرجاع، ابعتلنا على ماسنجر وبنرد عليك في أقرب وقت.</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">ماسنجر ميكزو ستور</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/mixostore.eg" target="_blank" rel="noopener">صفحة فيسبوك</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><b>ميكزو ستور</b> — The Mix You Need</div>
+    <div>منتجات مختارة للبيت والراحة والصحة · الطلب على ماسنجر</div>
+    <div>الموقع مش بيقدم نصايح طبية. لو عندك سؤال عن حالتك الصحية، اسأل دكتورك.</div>
+    <div>© 2026 ميكزو ستور</div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn btn-lime" href="https://m.me/mixostore.eg" target="_blank" rel="noopener">اطلب على ماسنجر</a>
+</div>
+
+</body>
+</html>
